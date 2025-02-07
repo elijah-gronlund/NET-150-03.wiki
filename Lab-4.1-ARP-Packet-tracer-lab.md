@@ -3,6 +3,7 @@ In this lab I used packet tracer to simulate a small network with 4 pc and a swi
 tools used:
 - Cisco Packet Tracer 
     - Command prompt and CLI from within CPT
+       - to add an IP to a computer click on computer>> config>> fast ethernet >> add IP and subnet
 
 Important commands used:
 Ping 
