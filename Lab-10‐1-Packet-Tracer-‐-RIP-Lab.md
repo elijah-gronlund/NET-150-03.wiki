@@ -13,6 +13,7 @@ RIP sends its full routing table to all connected routers every 30 seconds, trig
 In order to configure RIP you have to enable it on each router, and declaring which directly connected networks it should advertise to.
 
 To configure Rip follow these steps (Only type what's inside parenthesis) 
+
 Step 1 : Click on your router 
 
 Step 2 : Select config tab and select RIP 
