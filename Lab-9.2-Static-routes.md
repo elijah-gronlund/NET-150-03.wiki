@@ -35,18 +35,23 @@ Subnet mask: 255.255.255.0
 We have to configure these routers so they can all talk to each other and are able to send packets across the network. In order to do that we use the IP Route command, If I wanted to configure router 0 here is what the commands would look like
 
 Router(config)#ip route 192.168.1.0 255.255.255.0 192.168.4.2
+
 Router(config)#ip route 192.168.0.0 255.255.255.0 192.168.4.2
+
 Router(config)#ip route 192.168.3.0 255.255.255.0 192.168.4.2
 
 This will they configure the network, If I wanted to do this for router 1 it would look like this 
 
 Router(config)#ip route 192.168.2.0 255.255.255.0 192.168.4.1
+
 Router(config)#ip route 192.168.0.0 255.255.255.0 192.168.5.2
 
 And the last router router 2 would look like this 
 
 Router(config)#ip route 192.168.2.0 255.255.255.0 192.168.5.1
+
 Router(config)#ip route 192.168.1.0 255.255.255.0 192.168.5.1
+
 Router(config)#ip route 192.168.3.0 255.255.255.0 192.168.5.1
 
 One good thing to note is that these where apart of a 6 part network with 6 separate networks The following is the subnet table for that network 
