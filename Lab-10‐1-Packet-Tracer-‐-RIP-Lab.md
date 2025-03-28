@@ -28,7 +28,7 @@ Step 4 : Type (router rip) and enter
 
 Step 5 : Specify version type (version 2) 
 
-Step 6 : Specify the networks directly connected only the networks directly connected to that router 
+Step 6 : Specify the networks directly connected only the networks directly connected to that router by using network (Ip address) 
 
 
 
