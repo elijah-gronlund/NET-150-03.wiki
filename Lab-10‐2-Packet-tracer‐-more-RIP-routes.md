@@ -1,0 +1,1 @@
+In this Lab we are working with the RIP interface more and configuring RIP on routers as well as networks 
