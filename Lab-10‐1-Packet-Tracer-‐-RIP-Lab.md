@@ -1,5 +1,9 @@
 In this lab we are learning about RIP version 2 and how it works with Cisco Packet tracer, We will be making a basic topology and enable RIPv2 on the routers and then configure them to advertise the network so they can be communicated with.
 
+Dynamic is for routers that are directly connected
+
+Static are routers that are not directly connected 
+
 Max number of hops with RIP is 15
 RIP uses hop count as a metric 
 
