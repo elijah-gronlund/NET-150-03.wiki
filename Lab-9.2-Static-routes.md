@@ -1,5 +1,3 @@
-static is if it doesn't know the other networks and isn't connected
-dynamic is if its directly connected to the other networks 
 
 
 In this lab we had to make a Lan with 5 separate networks that could all communicate and talk to each other, In order to do this we had to do some  static routing. 
