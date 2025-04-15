@@ -63,7 +63,7 @@ Select the laptop you want to configure
 8. Once you do this you should have a strong Wifi connection on your laptop 
 
 
-
 I did have a problem with my laptop not connecting however the issue was simply that I misspelled default when typing in the network SSID Turns out for my SSID when I named it as (Default ) I left a space at the end of it 
 
 
+I also had a troubleshooting problem with my wireless router, where i had the wrong IP being 192.168.1.100 instead of 192.168.1.1 easy fix but for a while it prevented me from accessing my server from my web browser on my laptops.
