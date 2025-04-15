@@ -60,7 +60,10 @@ Select the laptop you want to configure
 
 7. On the next page confirm the new settings and press save
 
-8. 
+8. Once you do this you should have a strong Wifi connection on your laptop 
 
+
+
+I did have a problem with my laptop not connecting however the issue was simply that I misspelled default when typing in the network SSID Turns out for my SSID when I named it as (Default ) I left a space at the end of it 
 
 
